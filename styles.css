@@ -1,33 +1,27 @@
-/* =====================
-   RESET
-===================== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* =====================
-   PAGE (MOBILE FIRST)
-===================== */
+
 body {
   min-height: 100vh;
   background-color: #d6e2f0;
   font-family: Arial, Helvetica, sans-serif;
 
-  /* allow scrolling */
+
   padding: 24px;
 }
 
-/* wrapper */
+
 .page {
   display: flex;
   justify-content: center;
 }
 
-/* =====================
-   CARD
-===================== */
+
 .card {
   width: 100%;
   max-width: 320px;
@@ -37,9 +31,7 @@ body {
   text-align: center;
 }
 
-/* =====================
-   QR BOX
-===================== */
+
 .qr-box {
   background-color: #2c7dfa;
   padding: 16px;
@@ -52,9 +44,7 @@ body {
   border-radius: 8px;
 }
 
-/* =====================
-   TEXT
-===================== */
+
 h2 {
   font-size: 18px;
   margin-bottom: 12px;
@@ -67,9 +57,7 @@ p {
   line-height: 1.4;
 }
 
-/* =====================
-   DESKTOP ENHANCEMENT
-===================== */
+
 @media (min-width: 768px) {
   .page {
     min-height: 100vh;
